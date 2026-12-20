@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="chatbot-wrapper">
+
+    <!-- Header -->
+    <header class="chat-header">
+      <div class="bot-icon">AI</div>
+
+      <div>
+        <h3>AI Assistant</h3>
+        <span>Online</span>
+      </div>
+    </header>
+
+    <!-- Chat messages -->
+    <div class="chats-wrapper">
+      <div class="chats">
+
+        <div class="message ai-message">
+          Hello! How may I help you today?
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Input -->
+    <form class="input-field" id="chat-form">
+
+      <input
+        type="text"
+        required
+        placeholder="How may I help you?"
+        id="text-field"
+        autocomplete="off"
+      >
+
+      <button type="submit" class="submit-btn" id="send-chat">
+        ↑
+      </button>
+
+    </form>
+
+  </div>
+
+  <script type="module" src="chatbot.js"></script>
+
+</body>
+</html>
